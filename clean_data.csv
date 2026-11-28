@@ -1,0 +1,469 @@
+Year,Industry,gdp,AI usage
+1990,Manufacturing ,59.6,21.6
+1991,Manufacturing ,56.9,21.6
+1992,Manufacturing ,56.8,21.6
+1993,Manufacturing ,57.6,21.6
+1994,Manufacturing ,60.4,21.6
+1995,Manufacturing ,61.5,21.6
+1996,Manufacturing ,62.1,21.6
+1997,Manufacturing ,65.0,21.6
+1998,Manufacturing ,68.2,21.6
+1999,Manufacturing ,71.1,21.6
+2000,Manufacturing ,74.7,21.6
+2001,Manufacturing ,77.3,21.6
+2002,Manufacturing ,80.0,21.6
+2003,Manufacturing ,82.9,21.6
+2004,Manufacturing ,84.3,21.6
+2005,Manufacturing ,86.1,21.6
+2006,Manufacturing ,92.6,21.6
+2007,Manufacturing ,92.9,21.6
+2008,Manufacturing ,94.3,21.6
+2009,Manufacturing ,87.3,21.6
+2010,Manufacturing ,85.7,21.6
+2011,Manufacturing ,83.7,21.6
+2012,Manufacturing ,85.8,21.6
+2013,Manufacturing ,88.8,21.6
+2014,Manufacturing ,90.7,21.6
+2015,Manufacturing ,92.5,21.6
+2016,Manufacturing ,90.6,21.6
+2017,Manufacturing ,91.1,21.6
+2018,Manufacturing ,95.3,21.6
+2019,Manufacturing ,96.7,21.6
+2020,Manufacturing ,93.9,21.6
+2021,Manufacturing ,99.1,21.6
+2022,Manufacturing ,96.6,21.6
+2023,Manufacturing ,98.5,21.6
+2024,Manufacturing ,100.0,21.6
+2025,Manufacturing ,99.4,21.6
+1990,Construction ,99.8,13.0
+1991,Construction ,92.5,13.0
+1992,Construction ,87.9,13.0
+1993,Construction ,85.1,13.0
+1994,Construction ,83.3,13.0
+1995,Construction ,83.0,13.0
+1996,Construction ,84.9,13.0
+1997,Construction ,86.3,13.0
+1998,Construction ,90.2,13.0
+1999,Construction ,94.5,13.0
+2000,Construction ,94.5,13.0
+2001,Construction ,95.4,13.0
+2002,Construction ,94.5,13.0
+2003,Construction ,93.1,13.0
+2004,Construction ,91.6,13.0
+2005,Construction ,91.4,13.0
+2006,Construction ,91.5,13.0
+2007,Construction ,90.5,13.0
+2008,Construction ,85.8,13.0
+2009,Construction ,72.7,13.0
+2010,Construction ,78.2,13.0
+2011,Construction ,82.7,13.0
+2012,Construction ,81.7,13.0
+2013,Construction ,85.7,13.0
+2014,Construction ,88.4,13.0
+2015,Construction ,92.7,13.0
+2016,Construction ,94.3,13.0
+2017,Construction ,98.9,13.0
+2018,Construction ,98.7,13.0
+2019,Construction ,98.6,13.0
+2020,Construction ,84.7,13.0
+2021,Construction ,93.9,13.0
+2022,Construction ,99.9,13.0
+2023,Construction ,100.1,13.0
+2024,Construction ,100.0,13.0
+2025,Construction ,100.6,13.0
+1990,Wholesale and retail trade repair of motor vehicles and motorcycles ,68.3,20.5
+1991,Wholesale and retail trade repair of motor vehicles and motorcycles ,66.8,20.5
+1992,Wholesale and retail trade repair of motor vehicles and motorcycles ,69.6,20.5
+1993,Wholesale and retail trade repair of motor vehicles and motorcycles ,74.7,20.5
+1994,Wholesale and retail trade repair of motor vehicles and motorcycles ,78.1,20.5
+1995,Wholesale and retail trade repair of motor vehicles and motorcycles ,79.4,20.5
+1996,Wholesale and retail trade repair of motor vehicles and motorcycles ,81.9,20.5
+1997,Wholesale and retail trade repair of motor vehicles and motorcycles ,84.1,20.5
+1998,Wholesale and retail trade repair of motor vehicles and motorcycles ,82.4,20.5
+1999,Wholesale and retail trade repair of motor vehicles and motorcycles ,81.8,20.5
+2000,Wholesale and retail trade repair of motor vehicles and motorcycles ,88.7,20.5
+2001,Wholesale and retail trade repair of motor vehicles and motorcycles ,88.5,20.5
+2002,Wholesale and retail trade repair of motor vehicles and motorcycles ,88.3,20.5
+2003,Wholesale and retail trade repair of motor vehicles and motorcycles ,87.1,20.5
+2004,Wholesale and retail trade repair of motor vehicles and motorcycles ,88.4,20.5
+2005,Wholesale and retail trade repair of motor vehicles and motorcycles ,91.8,20.5
+2006,Wholesale and retail trade repair of motor vehicles and motorcycles ,96.3,20.5
+2007,Wholesale and retail trade repair of motor vehicles and motorcycles ,96.6,20.5
+2008,Wholesale and retail trade repair of motor vehicles and motorcycles ,95.0,20.5
+2009,Wholesale and retail trade repair of motor vehicles and motorcycles ,84.5,20.5
+2010,Wholesale and retail trade repair of motor vehicles and motorcycles ,92.5,20.5
+2011,Wholesale and retail trade repair of motor vehicles and motorcycles ,94.0,20.5
+2012,Wholesale and retail trade repair of motor vehicles and motorcycles ,95.9,20.5
+2013,Wholesale and retail trade repair of motor vehicles and motorcycles ,94.9,20.5
+2014,Wholesale and retail trade repair of motor vehicles and motorcycles ,102.9,20.5
+2015,Wholesale and retail trade repair of motor vehicles and motorcycles ,105.4,20.5
+2016,Wholesale and retail trade repair of motor vehicles and motorcycles ,107.3,20.5
+2017,Wholesale and retail trade repair of motor vehicles and motorcycles ,111.5,20.5
+2018,Wholesale and retail trade repair of motor vehicles and motorcycles ,110.3,20.5
+2019,Wholesale and retail trade repair of motor vehicles and motorcycles ,109.9,20.5
+2020,Wholesale and retail trade repair of motor vehicles and motorcycles ,97.8,20.5
+2021,Wholesale and retail trade repair of motor vehicles and motorcycles ,104.6,20.5
+2022,Wholesale and retail trade repair of motor vehicles and motorcycles ,105.0,20.5
+2023,Wholesale and retail trade repair of motor vehicles and motorcycles ,103.7,20.5
+2024,Wholesale and retail trade repair of motor vehicles and motorcycles ,100.0,20.5
+2025,Wholesale and retail trade repair of motor vehicles and motorcycles ,99.5,20.5
+1990,Transportation and storage ,51.6,19.4
+1991,Transportation and storage ,50.2,19.4
+1992,Transportation and storage ,51.6,19.4
+1993,Transportation and storage ,53.0,19.4
+1994,Transportation and storage ,56.0,19.4
+1995,Transportation and storage ,59.4,19.4
+1996,Transportation and storage ,63.0,19.4
+1997,Transportation and storage ,69.8,19.4
+1998,Transportation and storage ,75.9,19.4
+1999,Transportation and storage ,80.1,19.4
+2000,Transportation and storage ,81.4,19.4
+2001,Transportation and storage ,79.3,19.4
+2002,Transportation and storage ,75.8,19.4
+2003,Transportation and storage ,78.4,19.4
+2004,Transportation and storage ,81.0,19.4
+2005,Transportation and storage ,82.3,19.4
+2006,Transportation and storage ,85.7,19.4
+2007,Transportation and storage ,87.1,19.4
+2008,Transportation and storage ,88.8,19.4
+2009,Transportation and storage ,79.4,19.4
+2010,Transportation and storage ,83.8,19.4
+2011,Transportation and storage ,84.3,19.4
+2012,Transportation and storage ,85.7,19.4
+2013,Transportation and storage ,88.2,19.4
+2014,Transportation and storage ,88.9,19.4
+2015,Transportation and storage ,85.2,19.4
+2016,Transportation and storage ,86.7,19.4
+2017,Transportation and storage ,87.2,19.4
+2018,Transportation and storage ,89.2,19.4
+2019,Transportation and storage ,91.7,19.4
+2020,Transportation and storage ,61.4,19.4
+2021,Transportation and storage ,66.9,19.4
+2022,Transportation and storage ,91.2,19.4
+2023,Transportation and storage ,96.0,19.4
+2024,Transportation and storage ,100.0,19.4
+2025,Transportation and storage ,102.8,19.4
+1990,Accommodation and food service activities ,90.5,20.6
+1991,Accommodation and food service activities ,84.8,20.6
+1992,Accommodation and food service activities ,80.9,20.6
+1993,Accommodation and food service activities ,81.6,20.6
+1994,Accommodation and food service activities ,82.7,20.6
+1995,Accommodation and food service activities ,84.6,20.6
+1996,Accommodation and food service activities ,83.0,20.6
+1997,Accommodation and food service activities ,85.3,20.6
+1998,Accommodation and food service activities ,84.6,20.6
+1999,Accommodation and food service activities ,86.1,20.6
+2000,Accommodation and food service activities ,86.1,20.6
+2001,Accommodation and food service activities ,85.8,20.6
+2002,Accommodation and food service activities ,88.6,20.6
+2003,Accommodation and food service activities ,91.8,20.6
+2004,Accommodation and food service activities ,96.2,20.6
+2005,Accommodation and food service activities ,98.5,20.6
+2006,Accommodation and food service activities ,96.0,20.6
+2007,Accommodation and food service activities ,96.1,20.6
+2008,Accommodation and food service activities ,96.2,20.6
+2009,Accommodation and food service activities ,89.6,20.6
+2010,Accommodation and food service activities ,92.4,20.6
+2011,Accommodation and food service activities ,97.0,20.6
+2012,Accommodation and food service activities ,97.1,20.6
+2013,Accommodation and food service activities ,102.7,20.6
+2014,Accommodation and food service activities ,99.2,20.6
+2015,Accommodation and food service activities ,96.9,20.6
+2016,Accommodation and food service activities ,103.3,20.6
+2017,Accommodation and food service activities ,110.2,20.6
+2018,Accommodation and food service activities ,108.4,20.6
+2019,Accommodation and food service activities ,109.8,20.6
+2020,Accommodation and food service activities ,67.4,20.6
+2021,Accommodation and food service activities ,88.8,20.6
+2022,Accommodation and food service activities ,106.6,20.6
+2023,Accommodation and food service activities ,103.3,20.6
+2024,Accommodation and food service activities ,100.0,20.6
+2025,Accommodation and food service activities ,102.2,20.6
+1990,Information and communication ,5.8,58.3
+1991,Information and communication ,5.6,58.3
+1992,Information and communication ,5.7,58.3
+1993,Information and communication ,5.8,58.3
+1994,Information and communication ,6.0,58.3
+1995,Information and communication ,6.3,58.3
+1996,Information and communication ,6.5,58.3
+1997,Information and communication ,6.9,58.3
+1998,Information and communication ,8.7,58.3
+1999,Information and communication ,10.3,58.3
+2000,Information and communication ,13.5,58.3
+2001,Information and communication ,14.9,58.3
+2002,Information and communication ,16.7,58.3
+2003,Information and communication ,19.6,58.3
+2004,Information and communication ,21.6,58.3
+2005,Information and communication ,23.7,58.3
+2006,Information and communication ,25.0,58.3
+2007,Information and communication ,28.2,58.3
+2008,Information and communication ,31.2,58.3
+2009,Information and communication ,32.5,58.3
+2010,Information and communication ,34.6,58.3
+2011,Information and communication ,38.8,58.3
+2012,Information and communication ,41.1,58.3
+2013,Information and communication ,43.9,58.3
+2014,Information and communication ,49.7,58.3
+2015,Information and communication ,54.9,58.3
+2016,Information and communication ,60.6,58.3
+2017,Information and communication ,63.0,58.3
+2018,Information and communication ,71.0,58.3
+2019,Information and communication ,76.5,58.3
+2020,Information and communication ,79.3,58.3
+2021,Information and communication ,88.2,58.3
+2022,Information and communication ,92.8,58.3
+2023,Information and communication ,97.2,58.3
+2024,Information and communication ,100.0,58.3
+2025,Information and communication ,104.1,58.3
+1990,Real estate activities  ,48.0,25.1
+1991,Real estate activities  ,47.5,25.1
+1992,Real estate activities  ,47.6,25.1
+1993,Real estate activities  ,49.3,25.1
+1994,Real estate activities  ,52.0,25.1
+1995,Real estate activities  ,54.3,25.1
+1996,Real estate activities  ,57.4,25.1
+1997,Real estate activities  ,61.4,25.1
+1998,Real estate activities  ,61.3,25.1
+1999,Real estate activities  ,62.8,25.1
+2000,Real estate activities  ,62.7,25.1
+2001,Real estate activities  ,63.4,25.1
+2002,Real estate activities  ,63.8,25.1
+2003,Real estate activities  ,66.3,25.1
+2004,Real estate activities  ,66.6,25.1
+2005,Real estate activities  ,67.5,25.1
+2006,Real estate activities  ,69.2,25.1
+2007,Real estate activities  ,68.8,25.1
+2008,Real estate activities  ,69.7,25.1
+2009,Real estate activities  ,71.4,25.1
+2010,Real estate activities  ,74.7,25.1
+2011,Real estate activities  ,76.0,25.1
+2012,Real estate activities  ,80.2,25.1
+2013,Real estate activities  ,83.1,25.1
+2014,Real estate activities  ,85.2,25.1
+2015,Real estate activities  ,87.8,25.1
+2016,Real estate activities  ,89.4,25.1
+2017,Real estate activities  ,92.3,25.1
+2018,Real estate activities  ,92.9,25.1
+2019,Real estate activities  ,95.1,25.1
+2020,Real estate activities  ,94.7,25.1
+2021,Real estate activities  ,97.5,25.1
+2022,Real estate activities  ,99.2,25.1
+2023,Real estate activities  ,99.2,25.1
+2024,Real estate activities  ,100.0,25.1
+2025,Real estate activities  ,100.1,25.1
+1990,"Professional, scientific and technical activities ",34.4,45.8
+1991,"Professional, scientific and technical activities ",34.2,45.8
+1992,"Professional, scientific and technical activities ",33.6,45.8
+1993,"Professional, scientific and technical activities ",34.0,45.8
+1994,"Professional, scientific and technical activities ",35.5,45.8
+1995,"Professional, scientific and technical activities ",36.8,45.8
+1996,"Professional, scientific and technical activities ",38.5,45.8
+1997,"Professional, scientific and technical activities ",40.8,45.8
+1998,"Professional, scientific and technical activities ",43.2,45.8
+1999,"Professional, scientific and technical activities ",45.6,45.8
+2000,"Professional, scientific and technical activities ",48.2,45.8
+2001,"Professional, scientific and technical activities ",50.0,45.8
+2002,"Professional, scientific and technical activities ",51.1,45.8
+2003,"Professional, scientific and technical activities ",55.3,45.8
+2004,"Professional, scientific and technical activities ",59.0,45.8
+2005,"Professional, scientific and technical activities ",60.0,45.8
+2006,"Professional, scientific and technical activities ",64.7,45.8
+2007,"Professional, scientific and technical activities ",66.7,45.8
+2008,"Professional, scientific and technical activities ",65.9,45.8
+2009,"Professional, scientific and technical activities ",64.0,45.8
+2010,"Professional, scientific and technical activities ",66.7,45.8
+2011,"Professional, scientific and technical activities ",67.2,45.8
+2012,"Professional, scientific and technical activities ",69.0,45.8
+2013,"Professional, scientific and technical activities ",72.7,45.8
+2014,"Professional, scientific and technical activities ",75.7,45.8
+2015,"Professional, scientific and technical activities ",77.6,45.8
+2016,"Professional, scientific and technical activities ",78.5,45.8
+2017,"Professional, scientific and technical activities ",81.2,45.8
+2018,"Professional, scientific and technical activities ",83.2,45.8
+2019,"Professional, scientific and technical activities ",84.4,45.8
+2020,"Professional, scientific and technical activities ",82.7,45.8
+2021,"Professional, scientific and technical activities ",90.7,45.8
+2022,"Professional, scientific and technical activities ",96.3,45.8
+2023,"Professional, scientific and technical activities ",99.5,45.8
+2024,"Professional, scientific and technical activities ",100.0,45.8
+2025,"Professional, scientific and technical activities ",100.3,45.8
+1990,Administrative and support service activities ,36.9,29.5
+1991,Administrative and support service activities ,36.5,29.5
+1992,Administrative and support service activities ,36.1,29.5
+1993,Administrative and support service activities ,36.7,29.5
+1994,Administrative and support service activities ,38.3,29.5
+1995,Administrative and support service activities ,39.9,29.5
+1996,Administrative and support service activities ,41.8,29.5
+1997,Administrative and support service activities ,44.5,29.5
+1998,Administrative and support service activities ,44.8,29.5
+1999,Administrative and support service activities ,45.0,29.5
+2000,Administrative and support service activities ,46.0,29.5
+2001,Administrative and support service activities ,48.3,29.5
+2002,Administrative and support service activities ,48.0,29.5
+2003,Administrative and support service activities ,48.8,29.5
+2004,Administrative and support service activities ,50.3,29.5
+2005,Administrative and support service activities ,52.0,29.5
+2006,Administrative and support service activities ,53.5,29.5
+2007,Administrative and support service activities ,57.1,29.5
+2008,Administrative and support service activities ,58.5,29.5
+2009,Administrative and support service activities ,55.4,29.5
+2010,Administrative and support service activities ,57.6,29.5
+2011,Administrative and support service activities ,62.0,29.5
+2012,Administrative and support service activities ,65.7,29.5
+2013,Administrative and support service activities ,73.9,29.5
+2014,Administrative and support service activities ,80.6,29.5
+2015,Administrative and support service activities ,84.9,29.5
+2016,Administrative and support service activities ,86.4,29.5
+2017,Administrative and support service activities ,90.5,29.5
+2018,Administrative and support service activities ,91.5,29.5
+2019,Administrative and support service activities ,93.5,29.5
+2020,Administrative and support service activities ,80.0,29.5
+2021,Administrative and support service activities ,87.0,29.5
+2022,Administrative and support service activities ,96.4,29.5
+2023,Administrative and support service activities ,95.9,29.5
+2024,Administrative and support service activities ,100.0,29.5
+2025,Administrative and support service activities ,102.0,29.5
+1990,Education ,83.1,50.7
+1991,Education ,86.3,50.7
+1992,Education ,89.6,50.7
+1993,Education ,90.0,50.7
+1994,Education ,92.5,50.7
+1995,Education ,93.1,50.7
+1996,Education ,94.1,50.7
+1997,Education ,94.4,50.7
+1998,Education ,96.2,50.7
+1999,Education ,98.3,50.7
+2000,Education ,99.8,50.7
+2001,Education ,101.1,50.7
+2002,Education ,98.3,50.7
+2003,Education ,96.7,50.7
+2004,Education ,97.5,50.7
+2005,Education ,96.1,50.7
+2006,Education ,93.6,50.7
+2007,Education ,92.7,50.7
+2008,Education ,90.0,50.7
+2009,Education ,88.9,50.7
+2010,Education ,90.0,50.7
+2011,Education ,92.7,50.7
+2012,Education ,93.6,50.7
+2013,Education ,90.9,50.7
+2014,Education ,90.4,50.7
+2015,Education ,90.4,50.7
+2016,Education ,89.6,50.7
+2017,Education ,91.6,50.7
+2018,Education ,96.1,50.7
+2019,Education ,98.0,50.7
+2020,Education ,83.4,50.7
+2021,Education ,94.8,50.7
+2022,Education ,102.1,50.7
+2023,Education ,100.5,50.7
+2024,Education ,100.0,50.7
+2025,Education ,98.9,50.7
+1990,Human health and social work activities ,51.6,21.0
+1991,Human health and social work activities ,55.3,21.0
+1992,Human health and social work activities ,57.0,21.0
+1993,Human health and social work activities ,59.2,21.0
+1994,Human health and social work activities ,60.0,21.0
+1995,Human health and social work activities ,61.8,21.0
+1996,Human health and social work activities ,63.1,21.0
+1997,Human health and social work activities ,64.1,21.0
+1998,Human health and social work activities ,65.3,21.0
+1999,Human health and social work activities ,64.6,21.0
+2000,Human health and social work activities ,66.6,21.0
+2001,Human health and social work activities ,72.9,21.0
+2002,Human health and social work activities ,73.4,21.0
+2003,Human health and social work activities ,76.8,21.0
+2004,Human health and social work activities ,78.9,21.0
+2005,Human health and social work activities ,81.4,21.0
+2006,Human health and social work activities ,81.2,21.0
+2007,Human health and social work activities ,82.0,21.0
+2008,Human health and social work activities ,83.3,21.0
+2009,Human health and social work activities ,81.5,21.0
+2010,Human health and social work activities ,83.4,21.0
+2011,Human health and social work activities ,84.3,21.0
+2012,Human health and social work activities ,87.1,21.0
+2013,Human health and social work activities ,87.9,21.0
+2014,Human health and social work activities ,88.6,21.0
+2015,Human health and social work activities ,91.7,21.0
+2016,Human health and social work activities ,94.1,21.0
+2017,Human health and social work activities ,97.6,21.0
+2018,Human health and social work activities ,97.6,21.0
+2019,Human health and social work activities ,96.7,21.0
+2020,Human health and social work activities ,68.2,21.0
+2021,Human health and social work activities ,85.2,21.0
+2022,Human health and social work activities ,88.5,21.0
+2023,Human health and social work activities ,94.3,21.0
+2024,Human health and social work activities ,100.0,21.0
+2025,Human health and social work activities ,103.0,21.0
+1990,"Arts, entertainment and recreation ",61.1,32.2
+1991,"Arts, entertainment and recreation ",61.1,32.2
+1992,"Arts, entertainment and recreation ",62.0,32.2
+1993,"Arts, entertainment and recreation ",65.8,32.2
+1994,"Arts, entertainment and recreation ",68.7,32.2
+1995,"Arts, entertainment and recreation ",71.7,32.2
+1996,"Arts, entertainment and recreation ",73.1,32.2
+1997,"Arts, entertainment and recreation ",75.0,32.2
+1998,"Arts, entertainment and recreation ",69.1,32.2
+1999,"Arts, entertainment and recreation ",70.4,32.2
+2000,"Arts, entertainment and recreation ",72.0,32.2
+2001,"Arts, entertainment and recreation ",74.2,32.2
+2002,"Arts, entertainment and recreation ",79.2,32.2
+2003,"Arts, entertainment and recreation ",87.7,32.2
+2004,"Arts, entertainment and recreation ",92.2,32.2
+2005,"Arts, entertainment and recreation ",96.0,32.2
+2006,"Arts, entertainment and recreation ",97.0,32.2
+2007,"Arts, entertainment and recreation ",92.3,32.2
+2008,"Arts, entertainment and recreation ",92.2,32.2
+2009,"Arts, entertainment and recreation ",87.5,32.2
+2010,"Arts, entertainment and recreation ",86.1,32.2
+2011,"Arts, entertainment and recreation ",92.1,32.2
+2012,"Arts, entertainment and recreation ",89.9,32.2
+2013,"Arts, entertainment and recreation ",94.1,32.2
+2014,"Arts, entertainment and recreation ",94.4,32.2
+2015,"Arts, entertainment and recreation ",92.8,32.2
+2016,"Arts, entertainment and recreation ",89.5,32.2
+2017,"Arts, entertainment and recreation ",94.7,32.2
+2018,"Arts, entertainment and recreation ",92.6,32.2
+2019,"Arts, entertainment and recreation ",95.7,32.2
+2020,"Arts, entertainment and recreation ",69.5,32.2
+2021,"Arts, entertainment and recreation ",80.2,32.2
+2022,"Arts, entertainment and recreation ",94.8,32.2
+2023,"Arts, entertainment and recreation ",99.5,32.2
+2024,"Arts, entertainment and recreation ",100.0,32.2
+2025,"Arts, entertainment and recreation ",104.1,32.2
+1990,Other service activities  ,75.7,22.0
+1991,Other service activities  ,75.7,22.0
+1992,Other service activities  ,76.3,22.0
+1993,Other service activities  ,80.9,22.0
+1994,Other service activities  ,84.4,22.0
+1995,Other service activities  ,88.0,22.0
+1996,Other service activities  ,89.9,22.0
+1997,Other service activities  ,92.2,22.0
+1998,Other service activities  ,90.4,22.0
+1999,Other service activities  ,84.8,22.0
+2000,Other service activities  ,85.5,22.0
+2001,Other service activities  ,83.1,22.0
+2002,Other service activities  ,85.9,22.0
+2003,Other service activities  ,81.3,22.0
+2004,Other service activities  ,82.2,22.0
+2005,Other service activities  ,81.3,22.0
+2006,Other service activities  ,82.6,22.0
+2007,Other service activities  ,81.1,22.0
+2008,Other service activities  ,82.0,22.0
+2009,Other service activities  ,84.0,22.0
+2010,Other service activities  ,84.7,22.0
+2011,Other service activities  ,83.2,22.0
+2012,Other service activities  ,86.1,22.0
+2013,Other service activities  ,87.9,22.0
+2014,Other service activities  ,90.2,22.0
+2015,Other service activities  ,88.9,22.0
+2016,Other service activities  ,90.5,22.0
+2017,Other service activities  ,95.2,22.0
+2018,Other service activities  ,99.9,22.0
+2019,Other service activities  ,100.3,22.0
+2020,Other service activities  ,84.6,22.0
+2021,Other service activities  ,87.5,22.0
+2022,Other service activities  ,97.2,22.0
+2023,Other service activities  ,99.5,22.0
+2024,Other service activities  ,100.0,22.0
+2025,Other service activities  ,98.8,22.0
